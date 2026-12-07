@@ -182,6 +182,27 @@ df = pd.read_csv(Path("Crop_recommendation.csv"))
 
 The seed and `n_init` setting support repeatable K-Means results when using a compatible environment. The saved notebook outputs document the reported results; they do not by themselves verify a clean rerun on a different machine.
 
+## Classification setup
+
+Open [Crop_Recommendation_Workshop_Classification.ipynb](Crop_Recommendation_Workshop_Classification.ipynb) from the repository root with the dependencies in `requirements.txt`. The verified [crop_study_file.csv](crop_study_file.csv) is included in the repository, so the classification notebook can run offline once the dependencies are installed.
+
+To regenerate the study file, keep the original Workshop C source snapshots in the local `data/` directory. Run [Crop_Recommendation_Workshop_C.ipynb](Crop_Recommendation_Workshop_C.ipynb) from the top through Section 2.9. It joins the tracked `Crop_recommendation.csv` with the external crop data, applies the Workshop C transformations and writes the 2,200-row, 47-column study file. Then open the classification notebook and restart the kernel before running all cells.
+
+| Workshop C source snapshot | Local filename |
+|---|---|
+| [FAO EcoCrop via OpenCLIM](https://github.com/OpenCLIM/ecocrop/blob/main/EcoCrop_DB.csv) | `data/EcoCrop_DB.csv` |
+| [Statistics Canada field crops, table 32-10-0359-01](https://doi.org/10.25318/3210035901-eng), 2022–2026 window | `data/32100359-eng.zip` |
+| [Statistics Canada marketed fruits, table 32-10-0364-01](https://doi.org/10.25318/3210036401-eng), 2021–2025 window | `data/32100364-eng.zip` |
+| [Statistics Canada marketed vegetables, table 32-10-0365-01](https://doi.org/10.25318/3210036501-eng), 2021–2025 window | `data/32100365-eng.zip` |
+
+Statistics Canada updates and revises these tables. Use the cached snapshots from the regression run to reproduce its data. The original field-crop archive has SHA-256 `fbd01ee6cff277f6ad960048753bf519388eb16c830549cca2c4ee70d3dba9e3`.
+
+**Changes to the source data.** Group 6 generated `crop_study_file.csv` by joining crop-level data to Atharva Ingle's original Crop Recommendation Dataset (version 1), transforming selected measurements and encoding categorical variables. The source dataset carries the Apache 2.0 license. [Archived Kaggle data card](https://web.archive.org/web/20260515233904/https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset) · [Apache 2.0 license text](LICENSE-Crop-Recommendation-Apache-2.0.txt)
+
+FAO EcoCrop environmental ranges were selected for the crops in the study and joined by scientific name. FAO, EcoCrop, accessed December 7, 2026. [FAO dataset catalog](https://data.apps.fao.org/catalog/dataset/ecocrop) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Adapted from Statistics Canada, principal field crops (32-10-0359-01, 2022–2026), marketed fruits (32-10-0364-01, 2021–2025) and marketed vegetables (32-10-0365-01, 2021–2025). This does not constitute an endorsement by Statistics Canada of this product. [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/terms-conditions/open-licence)
+
 ## Data attribution
 
 **Dataset:** Atharva Ingle, [Crop Recommendation Dataset on Kaggle](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset).
