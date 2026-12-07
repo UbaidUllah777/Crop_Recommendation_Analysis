@@ -17,7 +17,7 @@ Use the same augmented study dataset and 80/20 row split as Workshop C (seed `61
 | Member | ID | Branch | Notebook responsibility | Speaking time |
 |---|---|---|---|---|
 | Rangeetha | 9081357 | `classification/Rangeetha` | Title, problem and Sections 1–6. Cover setup, augmented data, binary target, predictors, train/test split and one-hot encoding. Sections merged in PR #16 and verified in a fresh kernel. | 0:00–2:15 |
-| Ubaid Ullah | 9110715 | `classification/ubaid` | Sections 7–9. Build logistic regression and Naive Bayes as demonstrated in class. Compare each model’s train and test confusion matrices using accuracy, balanced accuracy and sensitivity (recall for High N). Explain the choice of classifier. Pending. | 2:15–4:15 |
+| Ubaid Ullah | 9110715 | `classification/ubaid` | Sections 7–9. Section 7 logistic regression is implemented and verified. Sections 8–9 are pending. Build Naive Bayes, compare each model’s train and test confusion matrices using accuracy, balanced accuracy and sensitivity (recall for High N), and explain the choice of classifier. | 2:15–4:15 |
 | Koushik Balne | 9087547 | `classification/koushik` | Sections 10–11. Discuss circumstances where another classifier would be preferred, summarize findings and limitations, and coordinate the final integrated run and submission. Pending. | 4:15–7:00 |
 
 Present from the same notebook submitted for grading. Plan for seven minutes, which the presentation instructions mark as mandatory. The grading instructions also refer to a five-minute slot. Everyone should be ready to present, connect to the classroom projector and answer questions about the code and results.
