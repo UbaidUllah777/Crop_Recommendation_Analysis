@@ -8,7 +8,7 @@
 **Integration branch:** _[to confirm, e.g. `Worshop/classification`]_ — each member branch merges only through a reviewed pull request  
 **Repository:** [UbaidUllah777/Crop_Recommendation_Analysis](https://github.com/UbaidUllah777/Crop_Recommendation_Analysis)  
 **Submission format:** Jupyter notebook (`.ipynb`) with HTML export; confirm against the assignment instructions  
-**Team number:** _[add — required in the notebook's title cell]_
+**Team number:** Group 6
 
 
 
@@ -38,7 +38,7 @@ The notebook reads `crop_study_file.csv`, the augmented study file created by th
 | Member | Student ID | GitHub | Branch | Responsibility | Presentation order |
 |---|---|---|---|---|---|
 | **Rangeetha** (Member 1) | **9081357** | [rangeethasajeer-debug](https://github.com/rangeethasajeer-debug) | `classification/rangeetha` | Title and team table, Problem and approach, notebook sections 1–6: setup and configuration, loading the study file, dependent variable (High N), predictors, train/test split and comparability checks, one-hot encoding | **Part 1 — 0:00–2:15** |
-| **Ubaid Ullah** (Member 2) | **9110715** | [UbaidUllah777](https://github.com/UbaidUllah777) | `classification/ubaid` | Notebook sections 7–9: logistic regression (fit, execution time, odds ratios) and Naive Bayes (fit, execution time), with train and test confusion matrices for both; the three measures, choice of best classifier, decision-boundary explanation |repository settings as repository owner | **Part 2 — 2:15–4:15** |
+| **Ubaid Ullah** (Member 2) | **9110715** | [UbaidUllah777](https://github.com/UbaidUllah777) | `classification/ubaid` | Notebook sections 7–9: logistic regression (fit, execution time, odds ratios) and Naive Bayes (fit, execution time), with train and test confusion matrices for both; the three measures, choice of best classifier, decision-boundary explanation repository settings as repository owner | **Part 2 — 2:15–4:15** |
 | **Koushik Balne** (Member 3) | **9087547** | [koushikbalne97](https://github.com/koushikbalne97) | `classification/koushik` | Notebook sections 10–11: t when logistic regression is preferred, conclusion; final integrated run, HTML export and submission | **Part 3 — 4:15–7:00** |
 
 
@@ -55,7 +55,6 @@ The assignment lists its requirements in its own order, and the notebook numbers
 | 4. Train/test split | 5: Split test/train; 6: One-hot encoding | Member 1 |
 | 5. Build the classifiers (logistic regression, Naive Bayes) | 7: Logistic regression; 8: Naive Bayes | Member 2 |
 | 6. Compare confusion matrices (train and test); accuracy, balanced accuracy and one other measure; choose the best and give reasons; when other classifiers are preferred | 9: Compare the classifiers; 10: When logistic regression is preferred; 11: Conclusion | Member 3 |
-| 7. Explain any tools beyond the class demo | Notes in sections 5, 9 and 10 | All |
 | 8. Seven-minute presentation from the notebook | Whole notebook | All |
 
 | Notebook section | Owner | Planned / implemented content | Status |
@@ -69,7 +68,7 @@ The assignment lists its requirements in its own order, and the notebook numbers
 | 6: One-hot encoding | Member 1 | Demo `ColumnTransformer`; `show_confusion()` helper repeating the demo's confusion-matrix steps | Confirmed on full run |
 | 7: Logistic regression | Member 2 | Demo pipeline, execution time, coefficients and odds ratios, train/test confusion matrices | Confirmed on full run |
 | 8: Naive Bayes | Member 2 | Demo pipeline, execution time, train/test confusion matrices | Confirmed on full run |
-| 9: Compare the classifiers | Member 3 | Three measures with reasons; comparison table; side-by-side test confusion matrices; best classifier; decision-boundary chart (temperature vs pH); table of spreads; per-crop accuracy | Confirmed on full run |
+| 9: Compare the classifiers | Member 2 | Three measures with reasons; comparison table; side-by-side test confusion matrices; best classifier; decision-boundary chart (temperature vs pH); table of spreads; per-crop accuracy | Confirmed on full run |
 | 10: When logistic regression is preferred | Member 3 | Refit with the 24 Workshop C regression predictors; circumstances where each classifier (and other lecture techniques) is preferred | Confirmed on full run |
 | 11: Conclusion | Member 3 | Summary, best classifier, limitations | Written; numbers match the run |
 
