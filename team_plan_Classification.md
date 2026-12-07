@@ -27,7 +27,6 @@ The notebook reads `crop_study_file.csv`, the augmented study file created by th
 - **80/20 split**  to keep exactly the same rows as the Workshop C regression.
 - **KS and chi-square comparability tests**, reused from Workshop C.
 - **Balanced accuracy and sensitivity**, calculated directly from the confusion matrix.
-- **`StandardScaler`**, used only in the section 10 check so logistic regression converges with 24 predictors.
 - **A two-predictor decision-boundary chart**, 
 
 
@@ -39,8 +38,8 @@ The notebook reads `crop_study_file.csv`, the augmented study file created by th
 | Member | Student ID | GitHub | Branch | Responsibility | Presentation order |
 |---|---|---|---|---|---|
 | **Rangeetha** (Member 1) | **9081357** | [rangeethasajeer-debug](https://github.com/rangeethasajeer-debug) | `classification/rangeetha` | Title and team table, Problem and approach, notebook sections 1–6: setup and configuration, loading the study file, dependent variable (High N), predictors, train/test split and comparability checks, one-hot encoding | **Part 1 — 0:00–2:15** |
-| **Ubaid Ullah** (Member 2) | **9110715** | [UbaidUllah777](https://github.com/UbaidUllah777) | `classification/ubaid` | Notebook sections 7–8: logistic regression (fit, execution time, odds ratios) and Naive Bayes (fit, execution time), with train and test confusion matrices for both; repository settings as repository owner | **Part 2 — 2:15–4:15** |
-| **Koushik Balne** (Member 3) | **9087547** | [koushikbalne97](https://github.com/koushikbalne97) | `classification/koushik` | Notebook sections 9–11: the three measures, choice of best classifier, decision-boundary explanation, when logistic regression is preferred, conclusion; final integrated run, HTML export and submission | **Part 3 — 4:15–7:00** |
+| **Ubaid Ullah** (Member 2) | **9110715** | [UbaidUllah777](https://github.com/UbaidUllah777) | `classification/ubaid` | Notebook sections 7–9: logistic regression (fit, execution time, odds ratios) and Naive Bayes (fit, execution time), with train and test confusion matrices for both; the three measures, choice of best classifier, decision-boundary explanation |repository settings as repository owner | **Part 2 — 2:15–4:15** |
+| **Koushik Balne** (Member 3) | **9087547** | [koushikbalne97](https://github.com/koushikbalne97) | `classification/koushik` | Notebook sections 10–11: t when logistic regression is preferred, conclusion; final integrated run, HTML export and submission | **Part 3 — 4:15–7:00** |
 
 
 
