@@ -18,7 +18,7 @@ Use the same augmented study dataset and 80/20 row split as Workshop C (seed `61
 |---|---|---|---|---|
 | Rangeetha | 9081357 | `classification/Rangeetha` | Title, problem and Sections 1–6. Cover setup, augmented data, binary target, predictors, train/test split and one-hot encoding. Sections merged in PR #16 and verified in a fresh kernel. | 0:00–2:15 |
 | Ubaid Ullah | 9110715 | `classification/ubaid` | Sections 7–9 complete and verified. Present the seven-predictor comparison and illustrate the model choice with the temperature–pH decision boundaries. Section 9 also includes training spread and per-crop test results from peer review. | 2:15–4:15 |
-| Koushik Balne | 9087547 | `classification/koushik` | Sections 10–11. Discuss circumstances where another classifier would be preferred, summarize findings and limitations, and coordinate the final integrated run and submission. Pending. | 4:15–7:00 |
+| Koushik Balne | 9087547 | `classification/koushik` | Sections 10–11. Discuss circumstances where another classifier would be preferred, summarize findings and limitations, and coordinate submission after final integrated verification. Sections 10-11 are complete, and the notebook passed a fresh Python 3.12.10 run; final submission is pending supervisor review. | 4:15–7:00 |
 
 Present from the same notebook submitted for grading. Plan for seven minutes, which the presentation instructions mark as mandatory. The grading instructions also refer to a five-minute slot. Everyone should be ready to present, connect to the classroom projector and answer questions about the code and results.
 
