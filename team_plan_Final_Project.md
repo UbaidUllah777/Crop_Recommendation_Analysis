@@ -27,7 +27,7 @@ Each member owns the sections and analysis classes below. Ubaid also owns the sh
 | Koushik Balne | 9087547 | `final-project-koushik` | 7–8: final dataset and split, clustering | `StudyData`, `ClimateClusterer` | 6:00–9:00 |
 | Ubaid Ullah | 9110715 | `final-project-ubaid` | 2: shared setup and integration. 9–12: linear regression and backward selection, logistic regression and Gaussian Naive Bayes, soil-test analysis, hypothesis and conclusion | `NitrogenModels`, `SoilTestAdvisor` | 9:00–15:00 |
 
-**Ubaid owns the repository and integration.** He maintains the shared imports, configuration and data loading, and runs final checks. Rangeetha's Sections 1 and 3–6 and Koushik's Sections 7–8 are already merged into `final-project` through PRs #20 and #21. Ubaid integrates Sections 9–12 with their analysis in the same notebook.
+**Ubaid owns the repository and integration.** He maintains the shared imports, configuration and data loading, and runs final checks. All three members completed their contributions. Rangeetha's Sections 1 and 3–6, Koushik's Sections 7–8, and Ubaid's shared setup and Sections 9–12 were integrated through PRs #20, #21 and #22, respectively. Rangeetha's final storyline revision merged in PR #24 at `35f1c1e`.
 
 ## What each owner checks
 
@@ -50,23 +50,19 @@ The integrated notebook uses the archived Workshop C transformations for the des
 | 9 | Legume coefficient alone and after climate adjustment | -36.3 N and -16.3 N |
 | 9 | Backward-selected regression | 21 of 24 predictors, test RMSE 16.0064, training adjusted R² 81.7%, mean-only test RMSE 37.0583 |
 | 10 | Logistic regression | 72.27% test accuracy, adjusted legume odds ratio 0.00946 |
-| 10 | Gaussian Naive Bayes | 83.41% test accuracy, 84.28% balanced accuracy, 90.48% sensitivity |
+| 10 | Gaussian Naive Bayes | 83.41% test accuracy, 84.28% balanced accuracy, 90.48% sensitivity, 78.09% specificity |
 | 11 | Crop-name training adjusted R² for N and between-crop share of pH variance | 89.38% and 36.78% |
 | 12 | Hypothesis | Partly supported. The adjusted legume coefficient is negative, and 3 of 6 groups have a qualifying pairing. |
 
-## Steps
+## Final notebook and submission
 
-- [ ] **1. Agree the split.** Sign off on this plan and the 12 statement titles. [All]
-- [ ] **2. Publish the starting notebook.** Push `Final_Project_Crop_Analyzer.ipynb` and `crop_study_file.csv` to `final-project`. [Ubaid]
-- [ ] **3. Branch.** Each member branches from `final-project` using the branch names above. [All]
-- [ ] **4. Work on your block in parallel.** Edit only your own class cells and section cells. Run All before each commit. [Each owner]
-- [ ] **5. Commit without outputs.** Clear all outputs before committing, so notebook diffs stay small and merge cleanly. [Each owner]
-- [ ] **6. Open pull requests** into `final-project`, one per member. [Each owner]
-- [ ] **7. Merge one at a time** and rerun after each merge. [Ubaid]
-- [ ] **8. Final run on the merged branch.** Use a fresh clone and the project environment. Run all cells in a fresh kernel for each setting of `PRESENTATION_MODE`. Verify 12 numbered sections, 57 cells, 22 code cells, seven analysis classes, no execution errors, the tables and metrics above, and disjoint training and test rows. [Ubaid]
-- [ ] **9. Export the merged presentation copy.** Check that sections 3, 4, 5, 6, 8, 9, 10 and 11 each show their figure in the HTML. Keep the executed notebook and HTML outside the repository. [Ubaid]
-- [ ] **10. Rehearse** the 15 minutes from the notebook; each member explains the data in under a minute. [All]
-- [ ] **11. Submit** the notebook and the repository link. [Ubaid]
+The final notebook has 44 cells, including 22 code cells, across 12 numbered sections with seven analysis classes. The presentation instructions cell, the `hide-input` and `presentation-skip` tags, empty tag lists, and `source_hidden` settings were removed. Code is accessible directly in Jupyter.
+
+- [x] Integrate all three contributions and Rangeetha's storyline revision. [All]
+- [x] Verify both modes in fresh kernels. Both runs produced execution counts 1–22, zero execution errors, the expected tables and metrics, and disjoint training and test rows. The saved presentation-mode notebook includes all eight figures in Sections 3, 4, 5, 6, 8, 9, 10 and 11. [Ubaid]
+- [ ] Review the saved presentation-mode notebook before publishing. [Ubaid]
+- [ ] Rehearse the 15-minute presentation directly in Jupyter. Each member explains their data in under a minute. [All]
+- [ ] Submit the executed Jupyter notebook and the repository link. [Ubaid]
 
 ## Rules that keep merges clean
 
@@ -76,9 +72,5 @@ The integrated notebook uses the archived Workshop C transformations for the des
 
 ## Presenting
 
-- Start Jupyter from the project `.venv`, open the notebook with both CSV files beside it, and select the `Python (project .venv)` kernel. Restart the kernel and run all cells with `PRESENTATION_MODE = False` to check the supporting tables. Set it to `True`, restart the kernel and run all cells again for the presentation. Keep `actual_vs_predicted` off for the eight-figure export.
-- Present from the executed notebook or export that saved copy to HTML using the project environment. Replace the input and output paths with your actual paths. The export hides code and omits setup and owner cells. Keep `PRESENTATION_MODE = True` in the tracked notebook and clear its outputs and execution counts before committing.
-
-```powershell
-python -m nbconvert --to html --no-input --TagRemovePreprocessor.remove_cell_tags=presentation-skip --output-dir "C:/path/outside/repo" "C:/path/outside/repo/Final_Project_Crop_Analyzer_Executed.ipynb"
-```
+- Start Jupyter from the project `.venv` with both CSV files beside the notebook. Restart the project kernel and run all cells with `PRESENTATION_MODE = False` to review the supporting tables. Set it to `True`, restart the kernel, and run all cells again. `SHOW_OPTIONAL` still controls optional output. Keep `actual_vs_predicted` off for the eight-figure presentation.
+- Present and submit `Final_Project_Crop_Analyzer.ipynb` directly in Jupyter. Save the final notebook with `PRESENTATION_MODE = True`, fresh outputs, and execution counts intact. The clear-output policy applied to development commits. Keep the outputs in the final presentation and submission notebook.
